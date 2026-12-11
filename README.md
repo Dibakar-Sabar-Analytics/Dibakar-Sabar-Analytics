@@ -21,28 +21,33 @@ I'm passionate about Data Analytics and Business Intelligence. I enjoy exploring
 
 ## 🛠️ Technical Skills
 
-**Programming & Database**
+### Programming & Database
 
-- Python
-- MySQL
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**Data Analysis**
+### Data Analysis
 
-- Pandas
-- NumPy
-- Statistics
-- Exploratory Data Analysis (EDA)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-**Data Visualization & BI**
+### Data Visualization & BI
 
-- Microsoft Power BI
-- Tableau
-- Microsoft Excel
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
-**Other Skills**
 
-- Generative AI
-- Prompt Engineering
+## 🧠 Additional Skills & Expertise
+
+![Generative AI](https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-4169E1?style=for-the-badge)
+![Statistics](https://img.shields.io/badge/Statistics-008080?style=for-the-badge)
+![EDA](https://img.shields.io/badge/Exploratory_Data_Analysis-2E8B57?style=for-the-badge)
+![Business Intelligence](https://img.shields.io/badge/Business_Intelligence-FF8C00?style=for-the-badge)
+![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-4682B4?style=for-the-badge)
+
 
 ## 📂 Featured Projects
 
