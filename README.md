@@ -35,10 +35,6 @@ Currently, I'm strengthening my expertise in **SQL, Python, Power BI, Tableau an
 
 ![Generative AI](https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-4169E1?style=for-the-badge)
-![Statistics](https://img.shields.io/badge/Statistics-008080?style=for-the-badge)
-![EDA](https://img.shields.io/badge/Exploratory_Data_Analysis-2E8B57?style=for-the-badge)
-![Business Intelligence](https://img.shields.io/badge/Business_Intelligence-FF8C00?style=for-the-badge)
-![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-4682B4?style=for-the-badge)
 
 
 ## 📂 Featured Projects
