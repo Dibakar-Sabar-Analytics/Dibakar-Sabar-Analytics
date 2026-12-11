@@ -63,7 +63,7 @@ Coming soon! I'm continuously building practical projects to demonstrate my anal
 - GitHub: https://github.com/dibakarsabar-analytics
 
 - LinkedIn: [Dibakar Sabar](https://www.linkedin.com/in/dibakar-sabar-315611206/)
-- GitHub: [DibakarSabar-Analytics]([https://github.com/dibakarsabar-analytics)
+- GitHub: [dibakarsabar-analytics](https://github.com/dibakarsabar-analytics)
 
 ---
 
