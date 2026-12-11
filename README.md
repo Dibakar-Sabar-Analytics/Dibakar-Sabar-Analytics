@@ -44,6 +44,8 @@ Coming soon! I'm continuously building practical projects to demonstrate my anal
 ## 📜 Certifications & Learning
 
 - The Art of Prompt Engineering
+- Generative AI Skills for Business Intelligence (BI)
+- Data Analytics with Gen AI
 
 ## 🤝 Connect With Me
 
