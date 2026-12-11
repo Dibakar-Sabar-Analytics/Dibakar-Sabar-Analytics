@@ -4,39 +4,31 @@
 
 ### Aspiring Data Analyst | SQL | Python | Excel | Power BI | Tableau
 
-Turning raw data into meaningful insights and supporting data-driven decision-making.
+I'm an aspiring **Data Analytics enthusiast** with 2 years of professional experience at the **State Forest, Environment & Climate Change Department**.
 
-I'm passionate about Data Analytics and Business Intelligence. I enjoy exploring datasets, identifying patterns, solving analytical problems, and communicating insights through effective visualizations.
+I enjoy turning raw data into meaningful insights, uncovering hidden patterns, and solving real-world problems through data-driven thinking.
+
+Currently, I'm strengthening my expertise in **SQL, Python, Power BI, Tableau and Excel**, applying my skills through hands-on projects in data analysis, visualization, and business intelligence.
 
 ---
 
 ## 👨‍💻 About Me
 
-- 📊 Aspiring Data Analyst focused on business and data analytics.
-- 🐍 Exploring Python for data analysis and statistical computing.
-- 🗄️ Practicing SQL and relational database management using MySQL.
-- 📈 Building interactive dashboards using Power BI and Tableau.
-- 📑 Developing analytical skills with Microsoft Excel.
+- 📊 Aspiring Data Analyst passionate about data analytics and business intelligence.
+- 🗄️ Working with SQL and relational databases using MySQL.
+- 📈 Creating interactive dashboards using Power BI and Tableau.
+- 📑 Analyzing data and developing insights using Microsoft Excel.
 - 🤖 Exploring Generative AI and Prompt Engineering.
+- 🎯 Goal: Transform data into actionable insights and grow as a Data Analyst.
 
 ## 🛠️ Technical Skills
 
-### Programming & Database
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### Data Analysis
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-### Data Visualization & BI
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
 
 
 ## 🧠 Additional Skills & Expertise
