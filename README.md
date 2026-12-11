@@ -59,16 +59,8 @@ Coming soon! I'm continuously building practical projects to demonstrate my anal
 
 ## 🤝 Connect With Me
 
-- GitHub: https://github.com/dibakarsabar-analytics
-
 - LinkedIn: [Dibakar Sabar](https://www.linkedin.com/in/dibakar-sabar-315611206/)
 - GitHub: [Dibakar-Sabar-Analytics](https://github.com/Dibakar-Sabar-Analytics)
-
----
-
----
-
----
 ---
 
 ⭐ *Thank you for visiting my GitHub profile!*
