@@ -39,7 +39,7 @@ Currently, I'm strengthening my expertise in **SQL, Python, Power BI, Tableau an
 
 ## 📂 Featured Projects
 
-Coming soon! I'm continuously building practical projects to demonstrate my analytical skills.
+Unlocking Customer Insights: A Statistical Investigation
 
 ## 📜 Certifications & Learning
 
