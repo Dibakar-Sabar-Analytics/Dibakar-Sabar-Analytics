@@ -49,8 +49,11 @@ Coming soon! I'm continuously building practical projects to demonstrate my anal
 
 ## 🤝 Connect With Me
 
-- LinkedIn: [Dibakar Sabar](https://www.linkedin.com/in/dibakar-sabar-315611206/)
-- GitHub: [Dibakar-Sabar-Analytics](https://github.com/Dibakar-Sabar-Analytics)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dibakar-sabar-315611206/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Dibakar-Sabar-Analytics)
+
 ---
 
 ⭐ *Thank you for visiting my GitHub profile!*
