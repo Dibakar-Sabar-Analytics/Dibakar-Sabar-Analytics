@@ -39,7 +39,30 @@ Currently, I'm strengthening my expertise in **SQL, Python, Power BI, Tableau an
 
 ## 📂 Featured Projects
 
-Unlocking Customer Insights: A Statistical Investigation
+## 📁 Featured Projects
+
+### 1. Retail Store Data Analysis – MySQL
+
+A relational database management and SQL analysis project developed using MySQL to explore customer behavior, product performance, order trends, and payment activities.
+
+**Technologies Used:**
+- MySQL
+- MySQL Workbench
+- SQL
+
+**Key Highlights:**
+- Designed a relational database consisting of six interconnected tables.
+- Created database relationships using Primary Keys and Foreign Keys.
+- Developed SQL queries covering six learning levels, from fundamentals to set operations.
+- Applied aggregate functions, multiple-table joins, and subqueries.
+- Explored customer purchasing behavior, product performance, and payment activities.
+- Designed an Entity Relationship Diagram (ERD) to visualize database relationships.
+
+🔗 [View Project on GitHub](https://github.com/Dibakar-Sabar-Analytics/Retail-Store-SQL-Analysis)
+
+---
+
+
 
 ## 📜 Certifications & Learning
 
