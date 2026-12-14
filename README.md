@@ -37,8 +37,6 @@ Currently, I'm strengthening my expertise in **SQL, Python, Power BI, Tableau an
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-4169E1?style=for-the-badge)
 
 
-## 📂 Featured Projects
-
 ## 📁 Featured Projects
 
 ### 1. Retail Store Data Analysis – MySQL
